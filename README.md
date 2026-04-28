@@ -46,7 +46,7 @@ This library physically swaps the bytes so legacy renderers display the correct 
 ## Installation
 
 ```bash
-composer require devanagari/reshaper
+composer require imsoft-dev/devanagari-reshaper
 ```
 
 ---
